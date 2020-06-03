@@ -11,15 +11,15 @@ We define 4 variables:
 - `hybrid` - Is Hybrid?
 
 Core:
-```
+```c++
 base_value[req_level] / 0.86 * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity])
 ```
 Module:
-```
+```c++
 base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity]) * (hybrid ? 0.7 : 1.0)
 ```
 Trinkets and Receivers:
-```
+```c++
 base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity])
 ```
 
