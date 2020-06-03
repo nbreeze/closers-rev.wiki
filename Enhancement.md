@@ -1,3 +1,6 @@
+# Enhancement Bonus
+
+
 # Appendix
 ## A.1 - Enhancement Base Value Table
 |Req. Level|Core|Module|Trinket|Receiver|
