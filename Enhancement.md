@@ -1,5 +1,21 @@
 # Enhancement Bonus
+We define 3 tables:
+- [`base_value`](#a1---enhancement-base-value-table)
+- [`base_value_factor`](#a2---enhancement-base-value-multiplier-table)
+- [`rarity_factor`](#a3---rarity-multiplier-table)
 
+Core:
+```
+base_value[req_level] / 0.86 * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity])
+```
+Module:
+```
+base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity]) * (hybrid ? 0.7 : 1.0)
+```
+Trinkets and Receivers:
+```
+base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity])
+```
 
 # Appendix
 ## A.1 - Enhancement Base Value Table
