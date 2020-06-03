@@ -4,6 +4,12 @@ We define 3 tables:
 - [`base_value_factor`](#a2---enhancement-base-value-multiplier-table)
 - [`rarity_factor`](#a3---rarity-multiplier-table)
 
+We define 4 variables:
+- `req_level` - Required Level
+- `enhance_level` - Enhance Level
+- `rarity` - Rarity
+- `hybrid` - Is Hybrid?
+
 Core:
 ```
 base_value[req_level] / 0.86 * (base_value_factor[enhance_level] - 1.0) * (rarity_factor[rarity])
