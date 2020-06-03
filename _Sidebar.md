@@ -1,4 +1,3 @@
 # File Formats
-[.NTF - Storage](.NTF)
-
-[.XMD - Animation Data](.XMD)
+- [.NTF - Storage](.NTF)
+- [.XMD - Animation Data](.XMD)
