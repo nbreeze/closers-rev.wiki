@@ -4,6 +4,6 @@ Topics:
 - [Enhancement](Enhancement)
 
 File Formats:
-- [.CMF - Storage](.CMF)
+- [.CMF - Archive](.CMF)
 - [.NTF - Storage](.NTF)
 - [.XMD - Animation Data](.XMD)
