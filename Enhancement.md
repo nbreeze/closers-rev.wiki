@@ -9,16 +9,11 @@ We define 4 variables:
 - `enhance_level` - Enhance Level
 - `rarity` - Rarity
 
-Core:
-```c++
-base_value[req_level] / 0.86 * (base_value_factor[enhance_level] - 1.0) * rarity_factor[rarity]
-```
-Module, Trinkets and Receivers:
+Formula:
 ```c++
 base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * rarity_factor[rarity]
 ```
->:warning: **NOTE:**
-> For Modules, if the module is a Hybrid module (Physical + Psi), multiply the result value by 0.7.
+For Cores, divide the result value by 0.86. For Modules, if the module is a Hybrid module (Physical + Psi), multiply the result value by 0.7.
 
 # Appendix
 ## A.1 - Enhancement Base Value Table
