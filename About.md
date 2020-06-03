@@ -1,4 +1,3 @@
-# About
 From the official Closers Steam page:
 >[Closers](https://store.steampowered.com/app/215830/Closers/) is an episodic anime action RPG bursting with spectacular battles and steeped in an epic storyline. Choose your Closer, gather your friends or dive in solo, and use your amazing powers to protect Earth, in mankind’s desperate battle against horrific monsters from another dimension!
 
