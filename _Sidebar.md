@@ -1,6 +1,7 @@
 - [Home](Home)
 
 Topics:
+- [Decompiling](Decompiling)
 - [Enhancement](Enhancement)
 
 File Formats:
