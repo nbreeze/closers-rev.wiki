@@ -42,6 +42,8 @@ unsigned int totalEntrySize = entry_count * sizeof(CMFFileEntry);
 xor_swap_encrypt( ptr, totalEntrySize, keys );
 ```
 
+See: [.CMF](.CMF)
+
 # .LUA, .XET, and .TET
 .LUA, .TET, and .XET are files composed of compiled Lua bytecode under version 5.1.5.
 
