@@ -13,7 +13,9 @@ We define 4 variables:
 ```c++
 base_value[req_level] * (base_value_factor[enhance_level] - 1.0) * rarity_factor[rarity]
 ```
-**For Cores:** Divide the result value by 0.86. **For Modules:** If the module is a Hybrid module, multiply the result value by 0.7.
+**For Cores:** Divide the result value by 0.86. 
+
+**For Modules:** If the module is a Hybrid module, multiply the result value by 0.7.
 
 # Appendix
 ## A.1 - Enhancement Base Value Table
