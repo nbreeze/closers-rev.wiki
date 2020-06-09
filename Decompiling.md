@@ -50,8 +50,6 @@ For more technical detail of the file format itself, see the [.CMF](.CMF) page.
 To decompile, use a Lua decompiler such as [luadec](https://github.com/viruscamp/luadec) to convert bytecode to readable format.
 
 >:warning: In .CMF files, these filetypes (along with .NTF files) are encrypted. Decrypt first using AES-256 before decompiling. Find both the key and the IV by unpacking the game executable and do some digging.
->
->However, the .LUA files you see in the game directory are not encrypted; they are either compressed or in plaintext.
 
 >:warning: In the case of luadec, you have to compile luadec with [Lua 5.1.5](https://www.lua.org/versions.html#5.1), *not* 5.1. If you don't do this, decompilation will **fail.**
 
