@@ -58,7 +58,7 @@ To decompile, use a Lua decompiler such as [luadec](https://github.com/viruscamp
 ## Exceptions
 **`CLIENT_CODE_*.LUA`** - compressed only; use INFLATE.
 
-**`DAT/DOWN_FILE_LIST.LUA`** - encrypted with `xor_swap_encrypt` and SEED.
+**`DAT_WEB/DOWN_FILE_LIST.LUA`** - encrypted with `xor_swap_encrypt` and SEED.
 
 # Appendix
 ## A.1
