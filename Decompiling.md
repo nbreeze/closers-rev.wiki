@@ -55,6 +55,11 @@ To decompile, use a Lua decompiler such as [luadec](https://github.com/viruscamp
 
 >:warning: In the case of luadec, you have to compile luadec with [Lua 5.1.5](https://www.lua.org/versions.html#5.1), *not* 5.1. If you don't do this, decompilation will **fail.**
 
+## Exceptions
+**`CLIENT_CODE_*.LUA`** - decompressed only; use INFLATE.
+
+**`DAT/DOWN_FILE_LIST.LUA`** - encrypted with `xor_swap_encrypt` and SEED.
+
 # Appendix
 ## A.1
 ```bms
