@@ -1,4 +1,4 @@
-![Closers Logo](https://github.com/nbreeze/closers-rev/raw/master/Closers_Logo.png)
+![Closers Logo](https://user-images.githubusercontent.com/38267635/84229006-5f14af80-aa9d-11ea-844b-9a88cb785693.png)
 
 From the official Closers Steam page:
 >[Closers](https://store.steampowered.com/app/215830/Closers/) is an episodic anime action RPG bursting with spectacular battles and steeped in an epic storyline. Choose your Closer, gather your friends or dive in solo, and use your amazing powers to protect Earth, in mankind’s desperate battle against horrific monsters from another dimension!
