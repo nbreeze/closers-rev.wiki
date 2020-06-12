@@ -1,4 +1,4 @@
-This file contains all of the headers of the .CMF files. It is most likely used as a way to quickly locate and verify assets across .CMF files.
+This file contains all of the headers of the .CMF files (despite the .CMF files still having their headers). It is most likely used as a way to quickly locate and verify assets across .CMF files.
 
 Upon launching the game, the game will uncompress this file into a separate file called `UNC_HEADER.CMF` with standard INFLATE.
 
